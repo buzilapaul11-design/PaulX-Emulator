@@ -1,0 +1,27 @@
+{
+  "appId": "com.paulx.internetpro",
+  "productName": "InternetPro",
+  "directories": {
+    "output": "release-internetpro"
+  },
+  "files": [
+    "internetpro/**/*",
+    "package.json"
+  ],
+  "extraMetadata": {
+    "name": "internetpro-browser",
+    "version": "1.0.0",
+    "main": "internetpro/main.cjs",
+    "dependencies": {}
+  },
+  "win": {
+    "target": [
+      "nsis"
+    ]
+  },
+  "nsis": {
+    "oneClick": false,
+    "allowToChangeInstallationDirectory": true,
+    "createDesktopShortcut": true
+  }
+}
